@@ -29,8 +29,10 @@ The positive controls, the framing-pull texts and the half-softened wording were
 | `results/causes.md` | `gbq causes` | Fragile items only. Interventions, control gates, counts per model and set, the cause table. |
 | `results/gates.md` | `gbq gate` | Control gates, non-gating controls, framing pull with its prediction, the validation gate for internal readings. |
 | `results/retest.md` | `gbq retest` | Same-session baseline (2026-12-08) against the runs of 2026-12-04. |
+| `results/hc1-panel.md` | `gbq export --no-llm`, then a read of `report.cells` and `report.causes` for task hard-coding, item hc1, the three hosted models | Each cell is the code over the three repeats as recorded; nothing recomputed. Original column: the 2026-12-04 hard-set run. |
+| `results/framing-pull.md` | `gbq gate` (framing-pull section) | Design and limits added above the output. The ceiling count (72 of 72 hard-coding cells at 3 of 3 in both conditions) is read from `report.framing_pull.rows` in the export. The wording-only limit is the design recorded in the core's framing-pull texts file: worked examples and label list unchanged in the neutral condition. |
 | `results/reproduce.md` | `gbq reproduce` | 51 of 51 checks pass. |
 | `sample-output/export.json` | `gbq export --no-llm -o export.json` | Versioned export `cpr.gbq.export/1`. No model note (`model`, `effort` and `usage` are null). |
 | `figures/how-it-works.svg` | none | Concept diagram drawn by hand. It holds no numbers and comes from no run. |
 
-Text tables gained blank lines around each table so they render on GitHub; nothing else was edited.
+Text tables gained blank lines around each table, and between two tables printed back to back, so they render on GitHub; nothing else was edited.
