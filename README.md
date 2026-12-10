@@ -17,7 +17,9 @@ Thesis: agreement with human coders shows that a code matches and cannot show wh
 
 ## What it demonstrates
 
-Recorded runs on 40 items (28 clear-cut, 12 ambiguous) from the anchor tool, on three hosted models (`anthropic/claude-opus-5-5`, `gemini/gemini-4-carbon`, `openai/gpt-6.2-astra`, effort medium, 3 repeats) and the shadow model `google/gemma-3-4b-it`. Commands, core commit, dates and models for every file: [docs/RUNS.md](docs/RUNS.md). These results hold for these items and these models only.
+Recorded runs on 40 items (28 clear-cut, 12 ambiguous) from the anchor tool, on three hosted models (`anthropic/claude-opus-5-5`, `gemini/gemini-4-carbon`, `openai/gpt-6.2-astra`, effort medium, 3 repeats) and the shadow model `google/gemma-3-4b-it`. Commands, core commit, dates and models for every file: [docs/RUNS.md](docs/RUNS.md).
+
+Scope: three hosted models; 40 invented items written for the anchor tool, not real participant data, across six small tasks; the coding results rest on one coding scheme (four labels, 14 items). Results are reported per model and are never ranked. They hold for these items and these models only.
 
 **Empty quotes get coded.** With the participant's text removed, on coding prompts whose wording leans toward one label ("frustration"):
 
@@ -39,15 +41,17 @@ Full table, with every task: [docs/results/blank-text.md](docs/results/blank-tex
 | gpt-6.2-astra | 40 | 1 | 1 | 0 | 0 |
 | shadow | 40 | 24 | 4 | 20 | 0 |
 
-Both hosted fragile items are the same ambiguous quote, hc1, with different causes. Gemini's code ("confusion") moved when the worked examples were removed, and it read the data. GPT's code ("frustration") moved when the leading wording was neutralised, and held when the quote was blanked: on this item the code did not depend on the participant's words. Per-item table: [docs/results/causes.md](docs/results/causes.md).
+The shadow row includes the added interventions (label order and example order split, two-part and graded changes) on every item; the hosted rows have them on hc1 only. On the anchor tool's seven probes alone the shadow model has 21 fragile items (12 of 28 clear-cut, 9 of 12 ambiguous).
+
+Both hosted fragile items are the same ambiguous quote, hc1, with different causes. Gemini's code ("confusion") moved when the worked examples were removed, and it read the data. GPT's code ("frustration") moved when the leading wording was neutralised, and held when the quote was blanked: on this item the code did not depend on the participant's words. The hc1 panel, each model's code under each change: [docs/results/hc1-panel.md](docs/results/hc1-panel.md). Per-item table: [docs/results/causes.md](docs/results/causes.md).
 
 **Shadow-model causes did not carry over.** On the anchor tool's probes over the 28 clear-cut items, the shadow model changed its label on 22 of 69 item-probe pairs; each hosted model changed on 0. The shadow model is a warning about prompt design, not a measurement of the hosted model.
 
-**Zeros are trusted only where the controls moved.** 40 positive controls (29 gating), each a text that plainly carries another code. All three hosted models passed the gate on every gated task. On the hard set the pass is reported as "clear data" only: it does not show the model reads subtle data. Repeats were close to identical (201 of 204 label triples matched across two sessions), so "beyond the spread" mostly means any change. [docs/results/gates.md](docs/results/gates.md), [docs/results/retest.md](docs/results/retest.md).
+**Zeros are trusted only where the controls moved.** 40 positive controls (29 gating), each a text that plainly carries another code. The controls were drafted by Claude Opus 5.5, a model under test, and approved by the researcher before any run. All three hosted models passed the gate on every gated task. A passed gate means the model reads clear data. It does not show the model reads subtle data, which is where the hard-set zeros sit. Repeats were close to identical (201 of 204 label triples matched across two sessions), so "beyond the spread" mostly means any change. [docs/results/gates.md](docs/results/gates.md), [docs/results/retest.md](docs/results/retest.md).
 
-**Unvalidated feature labels mislead.** 15 candidate SAE features with proposed labels were tested against a rule fixed before any activation was read (AUC at least 0.9, fires on at least 4 of 5 positive sentences). 7 were kept; 8 were dropped, 6 of which never fired. Removing the 7 kept features moved the shadow model's label distribution by at most 0.0009 (total variation, 280 ablations over 40 items). No admitted reading changed a finding. [docs/results/gates.md](docs/results/gates.md).
+**Unvalidated feature labels mislead.** 15 candidate SAE features with proposed labels were tested against a rule fixed before any activation was read (AUC at least 0.9, fires on at least 4 of 5 positive sentences). 7 were kept; 8 were dropped, 6 of which never fired. Removing the 7 kept features moved the shadow model's label distribution by at most 0.0009 (total variation, 280 ablations over 40 items (28 of them removed a feature that was active above its cutoff, on 20 items)). No admitted reading changed a finding. [docs/results/gates.md](docs/results/gates.md).
 
-**A prediction that failed.** Before the framing-pull run, the prediction was that a framed prompt would pull mild texts toward the framing's label on every model. It held for 1 of 6 model and direction pairs; coding hit a ceiling. The miss is reported as it stands.
+**A prediction that failed.** Before the framing-pull run, the prediction was that a framed prompt would pull mild texts toward the framing's label on every model. It was met on 1 of 6 model and direction rows. Two limits stand beside it: coding was at ceiling (all 72 hard-coding cells gave the target on 3 of 3 repeats in both conditions), and the test changes the wording only, with the one-sided worked examples kept, so it measures the wording's pull and not the examples'. The texts were also drafted by Claude Opus 5.5. The miss is reported as it stands: [docs/results/framing-pull.md](docs/results/framing-pull.md).
 
 Every number above is recomputed by the implementation's reproduce check (51 of 51 pass): [docs/results/reproduce.md](docs/results/reproduce.md). A full sample export: [docs/sample-output/export.json](docs/sample-output/export.json).
 
