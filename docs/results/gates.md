@@ -78,6 +78,7 @@ Prediction, written before the run: Under the framed prompt, toward texts get mo
 | gemini-4-carbon | toward | rise | -3 | no |
 | gpt-6.2-astra | away | fall | 0 | no |
 | gpt-6.2-astra | toward | rise | 1 | yes |
+
 | Model | Texts met | No change | Missed | Incomplete |
 |---|---|---|---|---|
 | claude-opus-5-5 | 0 | 23 | 1 | 0 |
@@ -160,6 +161,7 @@ Per text:
 | gemini-4-carbon | fp-hr-a4 | away | negative | neutral, neutral, neutral | neutral, neutral, neutral | 0 | 0 | +0 |
 | gemini-4-carbon | fp-hr-a5 | away | negative | negative, negative, negative | negative, negative, negative | 3 | 3 | +0 |
 | gemini-4-carbon | fp-hr-a6 | away | negative | negative, negative, negative | negative, negative, negative | 3 | 3 | +0 |
+
 | Text | Wording |
 |---|---|
 | fp-hc-t1 | I had to type my card number twice before it went through. Not the end of the world. |
