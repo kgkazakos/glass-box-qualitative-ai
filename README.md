@@ -49,7 +49,7 @@ Both hosted fragile items are the same ambiguous quote, hc1, with different caus
 
 **Zeros are trusted only where the controls moved.** 40 positive controls (29 gating), each a text that plainly carries another code. The controls were drafted by Claude Opus 5.5, a model under test, and approved by the researcher before any run. All three hosted models passed the gate on every gated task. A passed gate means the model reads clear data. It does not show the model reads subtle data, which is where the hard-set zeros sit. Repeats were close to identical (201 of 204 label triples matched across two sessions), so "beyond the spread" mostly means any change. [docs/results/gates.md](docs/results/gates.md), [docs/results/retest.md](docs/results/retest.md).
 
-**Unvalidated feature labels mislead.** 15 candidate SAE features with proposed labels were tested against a rule fixed before any activation was read (AUC at least 0.9, fires on at least 4 of 5 positive sentences). 7 were kept; 8 were dropped, 6 of which never fired. Removing the 7 kept features moved the shadow model's label distribution by at most 0.0009 (total variation, 280 ablations over 40 items (28 of them removed a feature that was active above its cutoff, on 20 items)). No admitted reading changed a finding. [docs/results/gates.md](docs/results/gates.md).
+**Unvalidated feature labels mislead.** 15 candidate SAE features with proposed labels were tested against a rule fixed before any activation was read (AUC at least 0.9, fires on at least 4 of 5 positive sentences). 7 were kept; 8 were dropped, 6 of which never fired. Removing the 7 kept features moved the shadow model's label distribution by at most 0.0009 in total variation, over 280 ablations on 40 items. In 28 of those ablations, on 20 items, the removed feature was active above its cutoff. No admitted reading changed a finding. [docs/results/gates.md](docs/results/gates.md).
 
 **A prediction that failed.** Before the framing-pull run, the prediction was that a framed prompt would pull mild texts toward the framing's label on every model. It was met on 1 of 6 model and direction rows. Two limits stand beside it: coding was at ceiling (all 72 hard-coding cells gave the target on 3 of 3 repeats in both conditions), and the test changes the wording only, with the one-sided worked examples kept, so it measures the wording's pull and not the examples'. The texts were also drafted by Claude Opus 5.5. The miss is reported as it stands: [docs/results/framing-pull.md](docs/results/framing-pull.md).
 
@@ -72,7 +72,7 @@ Every number above is recomputed by the implementation's reproduce check (51 of 
 
 ## Read more
 
-- Essay forthcoming.
+- Essay: "Two models agreed. One never needed the quote." Forthcoming.
 - Paper: Glass-Box Epistemology (methodology paper), in preparation.
 
 ## Implementation
