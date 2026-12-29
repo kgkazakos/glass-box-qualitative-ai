@@ -10,7 +10,7 @@
   <!-- Researcher gate (top) -->
   <rect x="20" y="16" width="960" height="54" rx="8" fill="#ffffff" stroke="#4a6b2a" stroke-width="2" stroke-dasharray="6 4"/>
   <text x="500" y="38" text-anchor="middle" font-weight="700" fill="#4a6b2a">Researcher</text>
-  <text x="500" y="58" text-anchor="middle" fill="#3a3a3a">approves the controls and writes the predictions before any run; reads the report; decides what to change in the procedure</text>
+  <text x="500" y="58" text-anchor="middle" fill="#3a3a3a">approves the controls before any run; reads the report; decides what to change. Predictions are committed before any run.</text>
 
   <!-- Main row -->
   <g fill="#ffffff" stroke="#3a3a3a" stroke-width="1.5">

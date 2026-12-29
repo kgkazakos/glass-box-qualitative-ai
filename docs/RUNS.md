@@ -17,9 +17,17 @@ Every number in this repository comes from the private implementation (`gbq`), r
 | 2026-12-08 | the same three models | effort medium, 3 repeats | 40 positive controls with a same-session baseline, the added interventions on hard item hc1, and 24 framing-pull texts under two conditions |
 | 2026-12-04 and 2026-12-08 | `google/gemma-3-4b-it` (shadow model), with the Gemma Scope 2 SAE `gemma-scope-2-4b-it-res/layer_17_width_16k_l0_medium` | local, no sampling | all interventions on all 40 items; the watchlist validation and feature ablations |
 
-Total cost of the hosted-model runs: $5.39.
+Cost of the hosted-model runs of 2026-12-08 (the positive controls with their baseline, the added interventions on hc1 and the framing-pull texts): $5.39. The 2026-12-04 runs belong to the anchor tool and are not included in this figure.
 
 The positive controls, the framing-pull texts and the half-softened wording were drafted by `anthropic/claude-opus-5-5`, which is also a model under test, and approved by the researcher before any run.
+
+The predictions were also drafted by `anthropic/claude-opus-5-5`. All three sets were committed before the runs they concern:
+
+- Hard-set predictions (2026-12-04): drafted in a model session, approved and amended by the researcher, committed before any run.
+- Predictions for the added interventions, rules H1 to H3 (2026-12-08; 208 for the shadow model, 21 for the hosted models): the three rules were drafted by the model and the entries generated from them; committed before the run; not reviewed by the researcher until the results were in.
+- Framing-pull prediction (2026-12-08): the researcher set its form; worded by the model; approved by the researcher and committed before any run.
+
+The anchor tool's 40 test items and the prompt parts around them were drafted in a model session by `anthropic/claude-opus-5-5`, which is also a model under test. The 12 ambiguous items and their prompts were shown to the researcher and approved before any run. The reversed-framing instruction and its examples were specified by the researcher and ran before the researcher read the text. The 28 clear-cut items and their prompts were not reviewed by the researcher before their first run.
 
 ## Outputs
 
@@ -33,6 +41,6 @@ The positive controls, the framing-pull texts and the half-softened wording were
 | `results/framing-pull.md` | `gbq gate` (framing-pull section) | Design and limits added above the output. The ceiling count (72 of 72 hard-coding cells at 3 of 3 in both conditions) is read from `report.framing_pull.rows` in the export. The wording-only limit is the design recorded in the core's framing-pull texts file: worked examples and label list unchanged in the neutral condition. |
 | `results/reproduce.md` | `gbq reproduce` | 51 of 51 checks pass. |
 | `sample-output/export.json` | `gbq export --no-llm -o export.json` | Versioned export `cpr.gbq.export/1`. No model note (`model`, `effort` and `usage` are null). |
-| `figures/how-it-works.svg` | none | Concept diagram drawn by hand. It holds no numbers and comes from no run. |
+| `figures/how-it-works.svg` | none | Concept diagram. It holds no numbers and comes from no run. |
 
 Text tables gained blank lines around each table, and between two tables printed back to back, so they render on GitHub; nothing else was edited.

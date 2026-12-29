@@ -57,14 +57,14 @@ Every number above is recomputed by the implementation's reproduce check (51 of 
 
 ## How it works
 
-![The coding prompt's parts are changed one at a time; replies from hosted and shadow models are compared with each model's own repeats; positive controls, a blank-text check and optional validated internal readings feed the cause report; the researcher approves controls and predictions before any run and reads the report.](docs/figures/how-it-works.svg)
+![The coding prompt's parts are changed one at a time; replies from hosted and shadow models are compared with each model's own repeats; positive controls, a blank-text check and optional validated internal readings feed the cause report; the researcher approves the controls before any run and reads the report; the predictions are committed before any run.](docs/figures/how-it-works.svg)
 
-- **In:** a closed-label coding prompt (instruction, label list, worked examples, participant text), the models to test, positive controls and predictions, both approved by the researcher before any run.
+- **In:** a closed-label coding prompt (instruction, label list, worked examples, participant text), the models to test, positive controls approved by the researcher before any run, and predictions committed before any run.
 - **Interventions:** one part of the prompt changed at a time (single), two parts together (to find causes that act only jointly), and a part half changed (graded). Everything else is held fixed.
 - **Reading a move:** a code moves when its majority over the repeats changes to a label never given on the unchanged prompt.
 - **Out:** for each item and model, a verdict: single cause, more than one cause, undetermined (with the reason), or stable. Removing the participant's text is a separate check of whether the code read the data at all; it is never named as a cause.
 - **Paradigm:** causal intervention analysis. Interventions need no access to a model's internals, so the same test runs on an open model and on a hosted one, and it does not rely on the model's written reasoning. A model asked why it chose a code gives a plausible account, not evidence. Mechanistic interpretability enters only as gated support.
-- **Human gates:** the researcher approves the controls and writes the predictions before any run, reads the report, and decides what to change in the coding procedure. The method recommends nothing on its own.
+- **Human gates:** the researcher approves the controls before any run, reads the report, and decides what to change in the coding procedure. The predictions are committed before any run. They were drafted in a model session by `anthropic/claude-opus-5-5`, which is also a model under test, and the researcher approved two of the three sets before their runs: the hard-set predictions and the framing-pull prediction. The third set, the predictions for the added interventions, was not reviewed by the researcher until the results were in. The method recommends nothing on its own.
 
 ## Built on
 
