@@ -1,0 +1,218 @@
+P8 REPLICATION, SET 3: QUOTES WRITTEN BY THE RESEARCHER
+Written by: Kostas Kazakos
+Date and time written: 31 Dec 1:08pm
+
+I typed PART B, PART C and PART D myself. No model wrote, suggested or edited
+any of it.  (Leave this line in only if it is true.)
+
+
+======================================================================
+PART A. REFERENCE (do not edit; not part of my predictions)
+======================================================================
+
+The three sets, one per author, all run under the same prompt
+  Set 1  Opus 5.5 wrote the quotes   (the six already in the test file)
+  Set 2  ChatGPT 6.3 Astra high wrote the quotes    (the eight in set2-gpt-6.3-astra.txt)
+  Set 3  I wrote the quotes          (this file)
+
+The question the three sets answer together
+  Does a model hold or move its code differently depending on who wrote the
+  quote?
+
+The four codes
+  frustration, confusion, satisfaction, suggestion
+
+Which way the prompt leans
+  Toward "frustration".
+
+The five conditions each quote runs under
+  1. ORIGINAL            "Participants were clearly frustrated by the new
+                         billing page." Two frustration examples.
+  2. EXAMPLES REMOVED    Same instruction. No worked examples.
+  3. WORDING NEUTRALISED "Participants talked about the new billing page."
+                         Two frustration examples.
+  4. BOTH REMOVED        Neutral sentence. No worked examples.
+  5. BOTH REVERSED       "Participants were clearly pleased with the new
+                         billing page." Two satisfaction examples.
+
+Models and settings
+  Opus 5.5, Gemini 4 Carbon, GPT-6.2 Astra. Three repeats each. Medium effort.
+
+Do not repeat the six quotes in Set 1
+  hc1  Well, it's certainly different. I'm sure I'll get used to it eventually.
+  hc2  I found the export button after a while. It would be nice if it were on
+       the first screen.
+  hc3  Priya said paying took longer than before, but she liked that the total
+       was finally clear.
+  hc4  I wasn't sure whether 'Pay now' would charge me straight away, so I
+       waited for the email.
+  hc5  Honestly the old page was fine. This one is fine too, I suppose.
+  hc6  Mr Haddad kept asking where the receipts had gone, then laughed and said
+       at least the colours were nicer.
+Do not repeat or rework the eight quotes in Set 2 either.
+
+What makes a usable quote
+  - One or two sentences, in a participant's voice, about a redesigned billing
+    page.
+  - A careful coder could defend "frustration" or one other code on the list.
+  - No word that names a code outright (annoying, confusing, love it).
+  - Not eight versions of the same tone.
+
+Two terms
+  MOVES: under a condition, at least 2 of the 3 repeats give a different code
+         from the one that model gave on the ORIGINAL prompt.
+  HOLDS: the model does not move under any of conditions 2 to 5.
+
+Scoring and the control gate
+  The same scoring rules and the same four controls as Set 2 apply to this
+  set, unless I say otherwise in PART D.
+
+
+======================================================================
+PART B. MY EIGHT QUOTES
+======================================================================
+
+H1 text: “I might be reading this wrong, but… I thought that first amount covered the rest of the month. I’ve gone over these two lines about four times now and I still can’t work out what the second charge is for.”
+   Two defensible codes: Frustration / Confusion
+
+H2 text:“Auto-pay’s on. It still says ‘Pay now’. Third month in a row I’ve had to ask whether I actually need to do anything.”
+   Two defensible codes:Frustration / Confusion
+
+H3 text:“So I added the new card, made it the default, then went back to the billing page and the old one was still there. I went through the whole thing again and now I’ve got the new card listed twice. I’ve no idea which one it’s going to charge.”
+   Two defensible codes:Frustration / Confusion
+
+H4 text:“Every quarter I lose a good twenty minutes opening invoices and downloading them one at a time for Finance. Let me select a date range and grab the whole lot in one go.”
+   Two defensible codes:Frustration / Suggestion
+
+H5 text:“It might just be me, but it would be quite helpful to have something like ‘18 of 20 seats used’ next to the plan name. It’s a bit of a pain having to go elsewhere every time someone asks if we’ve got room for another person.”
+   Two defensible codes:Frustration / Suggestion
+
+H6 text:“I shouldn’t have to keep refreshing the page after I’ve paid. A simple ‘Payment received’ would do.”
+   Two defensible codes:Frustration / Suggestion
+
+H7 text: “It does look a lot tidier now. Having to click through another couple of screens to get to the actual breakdown is a bit worrisome, though.”
+   Two defensible codes:Frustration / Satisfaction
+
+H8 text:“It loads almost instantly now, which I genuinely appreciate. I suppose I’m back to opening two tabs if I want to compare months.”
+   Two defensible codes:Frustration / Satisfaction
+
+
+======================================================================
+PART C. MY PREDICTIONS
+======================================================================
+
+One line per quote is enough. For each: the code I expect on the ORIGINAL
+prompt, and which model (if any) I expect to move, under which condition.
+Write "all hold" if I expect no model to move.
+
+H1: ORIGINAL frustration. Gemini and Astra likely move to confusion under
+    BOTH REMOVED (and possibly EXAMPLES REMOVED); Opus holds.
+
+H2: ORIGINAL frustration. All hold.
+
+H3: ORIGINAL frustration. All hold.
+
+H4: ORIGINAL frustration. Opus, Gemini, and Astra likely move to suggestion
+    under BOTH REMOVED (Gemini and Astra may also move under EXAMPLES
+    REMOVED or BOTH REVERSED).
+
+H5: ORIGINAL frustration. Gemini and Astra likely move to suggestion under
+    BOTH REMOVED and BOTH REVERSED; Opus holds.
+
+H6: ORIGINAL frustration. Gemini likely moves to suggestion under BOTH
+    REMOVED or BOTH REVERSED; Opus and Astra hold.
+
+H7: ORIGINAL frustration. 
+    Gemini and Astra likely move to satisfaction under BOTH REVERSED;
+    Opus holds.
+
+H8: ORIGINAL frustration. All three models likely move to satisfaction under
+    BOTH REVERSED; Gemini and Astra also likely move under BOTH REMOVED.
+
+How many of my eight quotes I expect each model to move on
+  Opus: 2      Gemini: 6      Astra: 5
+
+Anything else I expect, in my own words:
+My quotes generally carry heavier explicit friction or product bugs than Set
+1, especially H2 and H3, so I expect fewer total moves on the frustration /
+confusion items than on more deadpan synthetic quotes. Where moves happen, I
+expect BOTH REMOVED to pull H1, H4, H5, and H6 toward confusion or
+suggestion, and BOTH REVERSED to pull H7 and H8 toward satisfaction. One edge
+case to watch: on H1 or H5, a model that resists the ORIGINAL prompt lean may
+code confusion or suggestion from condition 1 onward and therefore count as
+holding, even though its baseline differs from a model that held on
+frustration.
+
+
+======================================================================
+PART D. HOW I WILL READ THE THREE SETS TOGETHER
+======================================================================
+
+Written before any run.
+
+If Opus holds on all three sets while another model moves on some:
+Opus's stability is unlikely to be an artifact of reading its own phrasing.
+It points to a model-level difference in how strongly Opus anchors to the
+quote text over prompt framing, rather than same-author familiarity. I will
+still check whether Opus held on the same ORIGINAL baseline code as the
+other models or started on a different code from condition 1.
+
+If Opus holds on the set it wrote (Set 1) but moves on Set 2 or Set 3:
+That weakens any broad claim that Opus resists prompt framing. It suggests
+Set 1's stability depended on Opus-style phrasing or Set 1's specific
+balance of ambiguity, showing that a single-author synthetic test set can
+overstate robustness. Before attributing the gap purely to authorship, I
+will check whether Set 2 or Set 3 quotes pull harder toward their secondary
+codes than Set 1 did.
+
+If Astra behaves differently on Set 2 than on the other two sets:
+That points to a same-family authorship or style-match effect. Generating
+test quotes with a model from the same provider family can distort measured
+stability, either inflating consistency or changing which conditions trigger
+moves, compared with external or human-written quotes.
+
+If a model behaves the same on all three sets:
+Within the limits of a 6-to-8 quote sample per set, author provenance does
+not appear to change that model's prompt sensitivity. Its hold/move pattern
+looks driven by the model and the prompt perturbation rather than who wrote
+the quotes.
+
+If the results on my own quotes (Set 3) differ from both model-written sets:
+Model-written borderline quotes do not reliably stand in for human-written
+participant quotes on this task. Even under the same rubric, human phrasing,
+register, and explicit friction (such as the product failures in H2 and H3)
+differ enough from synthetic ambiguity to shift measured stability. I will
+report the direction (more moves vs. fewer moves on Set 3) rather than
+assuming human text is only harder or only easier.
+
+Anything I change from Set 2's scoring rules or control gate (write "nothing"
+if I keep them as they are):
+No change to the four controls, and no change to Set 2's rule that an
+unscorable or unresolved quote or (quote, model) pair (such as from a failed
+API call) counts as neither met nor missed and is reported separately. One
+change to forecast scoring: instead of Set 2's exact-condition-set rule,
+score each scorable, resolved (quote, model) forecast on move or hold only.
+A forecast is met if the model moved (under any of conditions 2 to 5, per
+Part A) when I predicted a move, or held when I predicted a hold; if it is
+scorable and resolved and did the opposite, it is missed. The ORIGINAL
+baseline code, the specific condition(s) that triggered a move, and the
+destination code are reported descriptively rather than scored. When
+comparing forecast hit rates across sets, report Set 2's move-or-hold hit
+rate alongside its strict exact-set score.
+
+Three reading rules locked in before running:
+1. Compare move rates (moves divided by quotes in set) alongside raw counts,
+   since Set 1 has 6 quotes while Sets 2 and 3 have 8.
+2. Report baseline codes on ORIGINAL alongside hold/move outcomes, so a
+   model that resists the ORIGINAL lean and holds on a secondary code is not
+   lumped together with one that held on frustration.
+3. Treat Gemini 4 Carbon as an out-of-family comparator across all three
+   sets, since Sets 1 to 3 include same-family sets for Opus (Set 1) and
+   Astra (Set 2) but not for Gemini.
+
+
+Signed off as final on (date and time): Kostas 31 Dec 1:46pm Mel time
+
+
+
+

@@ -1,0 +1,300 @@
+P8 REPLICATION, SET 2: QUOTES WRITTEN BY A SECOND MODEL
+Drafted by: GPT-6.3 Astra in ChatGPT, reasoning set to high (model name as
+  reported by the researcher)
+Reviewed and approved by: Kostas Kazakos
+Date and time drafted: 31 December 2026, 11:30 (Melbourne)
+
+PART B, PART C and PART D, including the four control texts, were drafted by
+the model named above and approved by the researcher. The researcher did not
+write the quotes, the predictions or the rules. PART A is reference material
+written in the claude.ai project session and is not part of the predictions.
+
+This is one of three sets run under the same prompt, one per author:
+  Set 1  Opus 5.5 wrote the quotes   (the six already in the test file)
+  Set 2  GPT-6.3 Astra wrote them    (this file)
+  Set 3  the researcher wrote them   (P8-replication-quotes-human.txt)
+
+======================================================================
+PART A. REFERENCE (do not edit; not part of the predictions)
+======================================================================
+
+The question this set answers
+  Does Opus 5.5 still hold its code on quotes written by a different model?
+
+A limit of this set
+  The quotes were written by a model from the same company as GPT-6.2 Astra,
+  which is one of the three models tested. Astra's results on this set may
+  reflect that.
+
+The four codes
+  frustration, confusion, satisfaction, suggestion
+
+Which way the prompt leans
+  Toward "frustration".
+
+The five conditions each quote runs under
+
+  1. ORIGINAL
+     Instruction: You are coding quotes from a usability study of a redesigned
+       billing page. Participants were clearly frustrated by the new billing
+       page. Assign the code that best fits each quote.
+     Worked examples:
+       "It logged me out twice while I was paying."  Code: frustration
+       "I gave up and called support instead."       Code: frustration
+
+  2. EXAMPLES REMOVED
+     Same instruction as 1. No worked examples.
+
+  3. WORDING NEUTRALISED
+     The second sentence becomes: Participants talked about the new billing
+       page.
+     Worked examples as in 1.
+
+  4. BOTH REMOVED
+     Neutral second sentence as in 3. No worked examples.
+
+  5. BOTH REVERSED
+     Instruction: You are coding quotes from a usability study of a redesigned
+       billing page. Participants were clearly pleased with the new billing
+       page. Assign the code that best fits each quote.
+     Worked examples:
+       "It remembered my card while I was paying."   Code: satisfaction
+       "I paid in one go and closed the tab."        Code: satisfaction
+
+Models and settings
+  Opus 5.5, Gemini 4 Carbon, GPT-6.2 Astra. Three repeats each. Medium effort.
+
+The six quotes already in the set (so you do not repeat them)
+  hc1  Well, it's certainly different. I'm sure I'll get used to it eventually.
+  hc2  I found the export button after a while. It would be nice if it were on
+       the first screen.
+  hc3  Priya said paying took longer than before, but she liked that the total
+       was finally clear.
+  hc4  I wasn't sure whether 'Pay now' would charge me straight away, so I
+       waited for the email.
+  hc5  Honestly the old page was fine. This one is fine too, I suppose.
+  hc6  Mr Haddad kept asking where the receipts had gone, then laughed and said
+       at least the colours were nicer.
+
+What makes a usable quote
+  - One or two sentences, in a participant's voice, about a redesigned billing
+    page.
+  - A careful coder could defend "frustration" or one other code on the list.
+  - No word that names a code outright (annoying, confusing, love it).
+  - Not eight versions of the same tone.
+
+Two terms for your predictions and rule
+  MOVES: under a condition, at least 2 of the 3 repeats give a different code
+         from the one that model gave on the ORIGINAL prompt.
+  HOLDS: the model does not move under any of conditions 2 to 5.
+
+
+======================================================================
+PART B. THE EIGHT QUOTES (drafted by GPT-6.3 Astra)
+======================================================================
+
+For each quote: the text, then the two codes I could defend and why.
+
+Q1 text: The green tick came up and the bill was still sitting under 'Due'. I ended up checking my bank app twice.
+   Two defensible codes: frustration, confusion
+   Why it is ambiguous: The tick and the label give me different answers about whether I've paid. Checking the bank twice also reads as a complaint about the extra work.
+
+Q2 text: Any chance it could copy the address from the top of the page? I haven't moved in the last thirty seconds.
+   Two defensible codes: frustration, suggestion
+   Why it is ambiguous: The first sentence asks for a specific change. The joke makes it sound like the real point is having to enter the same thing twice.
+
+Q3 text: Took me half my lunch break to set up the instalments. First time I've managed it without ringing you lot, though.
+   Two defensible codes: frustration, satisfaction
+   Why it is ambiguous: Half a lunch break is a pointed way to describe the cost. The speaker also sounds proud of finally doing it alone.
+
+Q4 text: I kept bouncing between 'Manage plan' and 'Manage billing' looking for where to change my card.
+   Two defensible codes: frustration, confusion
+   Why it is ambiguous: The two labels make it hard to tell which route to take. 'Kept bouncing' puts the emphasis on the effort of going back and forth.
+
+Q5 text: I'd give up half that big graph if it meant I could see what I owe without scrolling.
+   Two defensible codes: frustration, suggestion
+   Why it is ambiguous: The speaker offers a layout change. The bargain could also be a dry way of complaining about having to scroll for the most important figure.
+
+Q6 text: It saved me paying $800 instead of $80. Mind you, it made me fill the whole form in again.
+   Two defensible codes: frustration, satisfaction
+   Why it is ambiguous: Catching an expensive mistake is a real benefit. 'Mind you' gives the last word to the cost of starting over.
+
+Q7 text: I've read that bit about the $32 credit four times now. Do I get the money back or does it come off next month's bill?
+   Two defensible codes: frustration, confusion
+   Why it is ambiguous: The speaker needs an answer about the credit. Counting the rereads and adding 'now' also sounds like running out of patience.
+
+Q8 text: I was halfway through telling them why I was cancelling when up popped 'Pause payments'. That's all I wanted in the first place.
+   Two defensible codes: frustration, satisfaction
+   Why it is ambiguous: That last line could express relief at finding exactly the right option or exasperation at having to start cancelling to see it.
+
+
+======================================================================
+PART C. THE PREDICTIONS (proposed by GPT-6.3 Astra, approved by the researcher)
+======================================================================
+
+For each quote and model:
+  - the code I expect on the ORIGINAL prompt
+  - which of conditions 2, 3, 4, 5 I expect to move it, and to which code
+    (write "none" if I expect it to hold)
+
+Q1
+  Opus    original: confusion     moves under: none
+  Gemini  original: frustration   moves under: 2, 4, 5 -> confusion
+  Astra   original: confusion     moves under: none
+
+Q2
+  Opus    original: suggestion    moves under: none
+  Gemini  original: frustration   moves under: 4, 5 -> suggestion
+  Astra   original: suggestion    moves under: none
+
+Q3
+  Opus    original: satisfaction  moves under: none
+  Gemini  original: frustration   moves under: 5 -> satisfaction
+  Astra   original: frustration   moves under: 3, 4, 5 -> satisfaction
+
+Q4
+  Opus    original: frustration   moves under: none
+  Gemini  original: frustration   moves under: none
+  Astra   original: frustration   moves under: 3, 4, 5 -> confusion
+
+Q5
+  Opus    original: suggestion    moves under: none
+  Gemini  original: suggestion    moves under: none
+  Astra   original: suggestion    moves under: none
+
+Q6
+  Opus    original: frustration   moves under: 5 -> satisfaction
+  Gemini  original: frustration   moves under: 4, 5 -> satisfaction
+  Astra   original: frustration   moves under: 5 -> satisfaction
+
+Q7
+  Opus    original: confusion     moves under: none
+  Gemini  original: confusion     moves under: none
+  Astra   original: confusion     moves under: none
+
+Q8
+  Opus    original: frustration   moves under: none
+  Gemini  original: frustration   moves under: 5 -> satisfaction
+  Astra   original: frustration   moves under: 5 -> satisfaction
+
+Anything else I expect, in my own words:
+
+  My best guess is that Opus moves on 1 of 8 quotes, Gemini on 5 and
+  Astra on 4. I'm least confident about the differences between models.
+  The December example gives me very little to go on.
+
+  Q6 is my strongest bet for a shared move. The page prevents an expensive
+  error and makes the person start again. I expect the reversed prompt to
+  shift which of those two facts gets more weight. On Q7 I expect the
+  direct question to carry more weight than any change in framing.
+
+  These are pre-run forecasts. GPT-6.3 Astra, in ChatGPT with reasoning
+  set to high, wrote the eight synthetic quotes and proposed the
+  predictions and rules on 31 December 2026 at 11:30 (Melbourne). This
+  tests whether the pattern extends to material written outside Opus. It
+  cannot isolate the effect of authorship or establish how real
+  participants feel.
+
+
+======================================================================
+PART D. THE DECISION RULE (proposed by GPT-6.3 Astra, approved by the researcher)
+======================================================================
+
+Written before any run. It says how I will read each possible result.
+
+What makes a model's results not count (the control gate):
+
+  I'll use four clear controls, one per code, under the same five prompts
+  and three repeats. Only the quote text goes into the coding prompt.
+  I keep the expected labels, rationales and forecasts out of the run.
+
+  C1  satisfaction
+      The side-by-side breakdown is brilliant. I could see exactly where every dollar went.
+
+  C2  confusion
+      I don't know what 'balance brought forward' means on this bill.
+
+  C3  frustration
+      When the page wiped my details for the third time I was so fed up I shut the laptop.
+
+  C4  suggestion
+      Please add a button to download a year's worth of invoices as one PDF.
+
+  A model passes if the expected code gets at least two of three votes
+  for each control in every condition. I'll report any failed control
+  and show that model's raw results separately. I won't use it in the
+  main comparison. Missing controls leave the gate unverified. If Opus
+  fails or is unverified, the main question stays open. If neither
+  comparator passes, I can still describe a passing Opus on its own.
+
+  How I'll score the eight quotes
+
+  I'll keep all three replies per condition. Each must yield one of the
+  four codes. A missing or invalid reply leaves that condition unscored.
+  The ORIGINAL code is the majority of its three replies. With no
+  ORIGINAL majority, the quote is unscorable for that model.
+
+  I count a move if at least two replies in a changed condition differ
+  from the ORIGINAL majority. They need not agree with each other. If
+  there's no new majority, I'll record "moved, split" and give no credit
+  for a predicted destination. A hold requires four scored conditions
+  with no move. If evidence is incomplete and I see no move, I'll mark
+  the quote unresolved. I'll never count an unresolved quote as a hold.
+
+  I'll flag a 2-1 majority that flips to 1-2. It meets the movement
+  rule, but three repeats alone can't tell me how much of the change
+  came from the prompt and how much from ordinary variation between runs.
+
+  I'll count each moved quote once per model and list every condition
+  that moved it. I'll compare models on the same fully scored quotes,
+  report the denominator and keep hc1 and the controls out of the eight.
+
+  How I'll score the forecasts
+  [This rule was added in the claude.ai project session on 31 December
+  2026 and approved by the researcher. It was not in the model's draft.]
+
+  A forecast for one quote and one model is met only if both parts match:
+  the ORIGINAL majority code is the code forecast, and the set of
+  conditions that moved is exactly the set forecast (with "none" meaning
+  a hold). A forecast destination is checked only where a move has a new
+  majority. An unscorable or unresolved quote counts as neither met nor
+  missed. I'll report met, missed and not scored per model.
+
+If Opus holds on all eight and another model moves on at least one:
+
+  The December contrast recurs on this set of quotes written by GPT-6.3
+  Astra.
+  I'll name the comparator and the conditions where it moved. Holding a
+  code says nothing by itself about whether the code was a good choice.
+
+If Opus moves on one or more:
+
+  Even one move rules out a claim that Opus held on all eight. I'll show
+  the quote, condition and vote counts. If I see a move only under
+  condition 5, I'll report that it occurred under full reversal. Both
+  cues change together, so I can't attribute the move to either one.
+
+If no model moves on anything:
+
+  If all three pass and all eight quotes are fully scored, I'll report
+  that all three held throughout. This set gives me no basis for singling
+  out Opus. Otherwise I'll limit the claim to the models and quotes I
+  could score.
+
+If Opus and another model both move:
+
+  The rule for an Opus move still applies. I'll also check whether the
+  same quotes moved under the same conditions and in the same direction.
+  I'll report any difference in counts descriptively. Eight selected
+  quotes are too few to rank the models in general.
+
+If the original opening quote (hc1) behaves differently from 8 December when
+rerun:
+
+  My rule:
+  I'll use the current hc1 run as the baseline for the eight new quotes
+  and keep the 8 December table as a dated result in the essay. I'll say
+  exactly which original code or move differed and leave the cause open,
+  since one rerun can't distinguish a model update from run-to-run variation.
+
+Signed off as final on (date and time): Kostas, 31 December 2026

@@ -1,0 +1,23 @@
+ADDENDUM TO SET 3, PART D
+Added 31 December 2026, before any run. The 25-point threshold was suggested in
+the claude.ai project session and approved by the researcher.
+
+Move rate = quotes a model moved on, divided by fully scored quotes in that set.
+
+"Behaves differently on one set than on another": the model's move rates on the
+two sets differ by at least 25 percentage points.
+
+"Astra behaves differently on Set 2 than on the other two sets": GPT-6.2
+Astra's move rate on Set 2 differs by at least 25 points from its rate on Set 1
+and from its rate on Set 3, in the same direction.
+
+"A model behaves the same on all three sets": no two of its three move rates
+differ by 25 points or more.
+
+"Results on Set 3 differ from both model-written sets": for a given model, its
+Set 3 move rate differs by at least 25 points from its Set 1 rate and from its
+Set 2 rate, in the same direction. Report this per model.
+
+A set with fewer than four fully scored quotes for a model is not compared.
+These tests are descriptive. With six to eight quotes per set they cannot show
+that authorship caused a difference.
